@@ -1,50 +1,226 @@
-# [Theme 1.1](#)
-## [Initiative 1](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
-## [Initiative 2](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
-## [Initiative 3](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
+# Table of Contents
 
-# [Theme 1.2](#)
-## [Initiative 1](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
-## [Initiative 2](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
-## [Initiative 3](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
+<details>
+  <summary><a href="#theme-1-1">Theme 1.1</a></summary>
+  <ul>
+    <li>
+      <details>
+        <summary><a href="#initiative-1">Initiative 1</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-1">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-1">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-2">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-2">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#initiative-2">Initiative 2</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-3">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-3">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-4">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-4">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#initiative-2">Initiative 3</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-3">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-3">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-4">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-4">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
 
-# [Theme 1.3](#)
-## [Initiative 1](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
-## [Initiative 2](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
-## [Initiative 3](#)
-### [Epic 1](#)
-[User Story](#)
-### [Epic 2](#)
-[User Story](#)
+<details>
+  <summary><a href="#theme-1-1">Theme 1.2</a></summary>
+  <ul>
+    <li>
+      <details>
+        <summary><a href="#initiative-1">Initiative 1</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-1">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-1">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-2">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-2">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#initiative-2">Initiative 2</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-3">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-3">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-4">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-4">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#initiative-2">Initiative 3</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-3">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-3">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-4">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-4">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary><a href="#theme-1-1">Theme 1.3</a></summary>
+  <ul>
+    <li>
+      <details>
+        <summary><a href="#initiative-1">Initiative 1</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-1">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-1">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-2">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-2">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#initiative-2">Initiative 2</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-3">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-3">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-4">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-4">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary><a href="#initiative-2">Initiative 3</a></summary>
+        <ul>
+          <li>
+            <details>
+              <summary><a href="#epic-3">Epic 1</a></summary>
+              <ul>
+                <li><a href="#user-story-3">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><a href="#epic-4">Epic 2</a></summary>
+              <ul>
+                <li><a href="#user-story-4">User Story</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
