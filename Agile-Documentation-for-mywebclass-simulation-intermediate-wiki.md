@@ -1,32 +1,46 @@
 Welcome to the Agile documentation for our mywebclass-simulation-intermediate. Here, you'll find information on our project's themes, initiatives, epics, and user stories, as well as documentation on our Agile methodology and team roles.
-# Team Members
-- Argam Usman Ali
-- Carlos Segarra
-- Frank Xu
-# Roles
+
+# Team Members Roles
 ## Arqam Usman Ali (Project Manager):
 - Clone the project repository and add team members as collaborators (Team Management)
 - Reflect on the process and outcomes of the activity, and post reflections to the Team Formation Discussion Board in Canvas (Team Management)
 - Create and manage the GitHub Project board (Project Management)
 - Participate in creating a PowerPoint for the agile documentation (Project Analysis)
 - Contribute to the project documentation on the repository's wiki (Project Analysis
-### Tasks:
-1. Project Management and Team Formation Report:
-* Oversee overall project management, ensuring the team is on track to meet deadlines and accomplish their tasks.
-* Create and submit reports on team formation, collaboration, and progress.
-
-2. Website Legal Research, Implementation, Testing, and Issue Resolutions:
-* Conduct research on the website's legal requirements and best practices, including privacy policies, terms of service, and data protection regulations.
-* Implement and test these legal requirements on the website, and resolve related issues.
-
-3. Team Improvement Plan:
-* Develop and implement a plan to improve team collaboration, communication, and efficiency.
-* Monitor the progress of the improvement plan and make adjustments as needed.
-
-4. SEO Research, Implementation, Testing, and Issue Resolutions:
-* Conduct research on Search Engine Optimization (SEO) best practices and techniques.
-* Implement and test SEO strategies on the website to improve its visibility and ranking on search engines.
-* Resolve any issues related to SEO implementation and performance.
+<details>
+  <summary>Tasks</summary>
+  <ol>
+    <li>
+      <p>Project Management and Team Formation Report:</p>
+      <ul>
+        <li>Oversee overall project management, ensuring the team is on track to meet deadlines and accomplish their tasks.</li>
+        <li>Create and submit reports on team formation, collaboration, and progress.</li>
+      </ul>
+    </li>
+    <li>
+      <p>Website Legal Research, Implementation, Testing, and Issue Resolutions:</p>
+      <ul>
+        <li>Conduct research on the website's legal requirements and best practices, including privacy policies, terms of service, and data protection regulations.</li>
+        <li>Implement and test these legal requirements on the website, and resolve related issues.</li>
+      </ul>
+    </li>
+    <li>
+      <p>Team Improvement Plan:</p>
+      <ul>
+        <li>Develop and implement a plan to improve team collaboration, communication, and efficiency.</li>
+        <li>Monitor the progress of the improvement plan and make adjustments as needed.</li>
+      </ul>
+    </li>
+    <li>
+      <p>SEO Research, Implementation, Testing, and Issue Resolutions:</p>
+      <ul>
+        <li>Conduct research on Search Engine Optimization (SEO) best practices and techniques.</li>
+        <li>Implement and test SEO strategies on the website to improve its visibility and ranking on search engines.</li>
+        <li>Resolve any issues related to SEO implementation and performance.</li>
+      </ul>
+    </li>
+  </ol>
+</details>
 
 ## Carlos Segarra (Web Developer):
 - Participate in creating a PowerPoint for the agile documentation (Project Analysis)
@@ -34,16 +48,30 @@ Welcome to the Agile documentation for our mywebclass-simulation-intermediate. H
 - Participate in the creation of the table for issue tracking in a markdown file (Project Management)
 - Work on product development tasks and document the progress (Product Development)
 - Create a PowerPoint with embedded videos to showcase product development (Product Development)
-### Tasks:
-1. Web Accessibility and Internationalization Research, Implementation, Testing, and Issue Resolutions:
-* Research and implement best practices for web accessibility and internationalization, ensuring the website is usable for people with disabilities and supports multiple languages.
-* Test and resolve any issues related to accessibility and internationalization.
-
-2. DevOps:
-* Collaborate with other team members on DevOps tasks, which may include setting up and configuring continuous integration and deployment pipelines, containerization, or other infrastructure-related tasks.
-
-3. Development of Responsive Content Template and Homepage:
-* Design and develop a responsive content template and homepage for the project, ensuring that the website looks and functions well on various devices and screen sizes.
+<details>
+  <summary><strong>Tasks:</strong></summary>
+  <ol>
+    <li>
+      <p><strong>Web Accessibility and Internationalization Research, Implementation, Testing, and Issue Resolutions:</strong></p>
+      <ul>
+        <li>Research and implement best practices for web accessibility and internationalization, ensuring the website is usable for people with disabilities and supports multiple languages.</li>
+        <li>Test and resolve any issues related to accessibility and internationalization.</li>
+      </ul>
+    </li>
+    <li>
+      <p><strong>DevOps:</strong></p>
+      <ul>
+        <li>Collaborate with other team members on DevOps tasks, which may include setting up and configuring continuous integration and deployment pipelines, containerization, or other infrastructure-related tasks.</li>
+      </ul>
+    </li>
+    <li>
+      <p><strong>Development of Responsive Content Template and Homepage:</strong></p>
+      <ul>
+        <li>Design and develop a responsive content template and homepage for the project, ensuring that the website looks and functions well on various devices and screen sizes.</li>
+      </ul>
+    </li>
+  </ol>
+</details>
 
 ## Frank Xu (Testing and Quality Assurance):
 - Participate in creating a PowerPoint for the agile documentation (Project Analysis)
@@ -51,22 +79,39 @@ Welcome to the Agile documentation for our mywebclass-simulation-intermediate. H
 - Participate in the creation of the table for issue tracking in a markdown file (Project Management)
 - Backend Testing and DevOps Tools Testing and Evaluation (DevOps and Site Reliability)
 - Create a PowerPoint with slides to report tests (DevOps and Site Reliability)
-### Tasks:
-1. Web Accessibility and Internationalization Research, Implementation, Testing, and Issue Resolutions:
-* Research and implement best practices for web accessibility and internationalization, ensuring the website is usable for people with disabilities and supports multiple languages.
-* Test and resolve any issues related to accessibility and internationalization.
-
-2. DevOps and SRE Research, Implementation, Testing, and Issue Resolutions:
-* Collaborate with other team members on DevOps and Site Reliability Engineering (SRE) tasks, which may include setting up and configuring continuous integration and deployment pipelines, containerization, monitoring, or other infrastructure-related tasks.
-* Test and resolve any issues related to DevOps and SRE.
-
-3. Development of Responsive Content Template and Homepage:
-* Assist in designing and developing a responsive content template and homepage for the project, ensuring that the website looks and functions well on various devices and screen sizes.
-
-4. Testing and Quality Assurance:
-* Develop and execute test plans for the project, including functional, performance, and security testing.
-* Ensure the website meets the necessary quality standards and works correctly on different devices, browsers, and platforms.
-* Identify and report any defects or issues, and work with the development team to resolve them.
+<details>
+  <summary><strong>Tasks:</strong></summary>
+  <ol>
+    <li>
+      <p><strong>Web Accessibility and Internationalization Research, Implementation, Testing, and Issue Resolutions:</strong></p>
+      <ul>
+        <li>Research and implement best practices for web accessibility and internationalization, ensuring the website is usable for people with disabilities and supports multiple languages.</li>
+        <li>Test and resolve any issues related to accessibility and internationalization.</li>
+      </ul>
+    </li>
+    <li>
+      <p><strong>DevOps and SRE Research, Implementation, Testing, and Issue Resolutions:</strong></p>
+      <ul>
+        <li>Collaborate with other team members on DevOps and Site Reliability Engineering (SRE) tasks, which may include setting up and configuring continuous integration and deployment pipelines, containerization, monitoring, or other infrastructure-related tasks.</li>
+        <li>Test and resolve any issues related to DevOps and SRE.</li>
+      </ul>
+    </li>
+    <li>
+      <p><strong>Development of Responsive Content Template and Homepage:</strong></p>
+      <ul>
+        <li>Assist in designing and developing a responsive content template and homepage for the project, ensuring that the website looks and functions well on various devices and screen sizes.</li>
+      </ul>
+    </li>
+    <li>
+      <p><strong>Testing and Quality Assurance:</strong></p>
+      <ul>
+        <li>Develop and execute test plans for the project, including functional, performance, and security testing.</li>
+        <li>Ensure the website meets the necessary quality standards and works correctly on different devices, browsers, and platforms.</li>
+        <li>Identify and report any defects or issues, and work with the development team to resolve them.</li>
+      </ul>
+    </li>
+  </ol>
+</details>
 
 # Theme 1.1: User Experience and Interface
 This theme combines User Experience and Interface Design, Web Accessibility and Internationalization, and Responsive Design. It focuses on providing a seamless, user-friendly experience across different devices, languages, and accessibility needs.
