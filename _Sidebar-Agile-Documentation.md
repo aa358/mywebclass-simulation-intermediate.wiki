@@ -1,8 +1,4 @@
-<div class="dropdown">
-  <button class="dropbtn">Click me!</button>
-  <div class="dropdown-content">
-    <a href="#">Link 1</a>
-    <a href="#">Link 2</a>
-    <a href="#">Link 3</a>
-  </div>
-</div>
+<details>
+  <summary>Click me to expand</summary>
+  <p>This is the content of the collapsible section.</p>
+</details>
