@@ -1,4 +1,4 @@
-# Develop User-Centric Designs Based on Research and Personas
+
 
 ## Description:
 This initiative aims to create a user-centered website design by researching and developing personas representing our target audience. By understanding our user's needs and preferences deeply, we can create a website that is intuitive, user-friendly and meets their expectations.
