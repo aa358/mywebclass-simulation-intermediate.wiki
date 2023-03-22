@@ -1,11 +1,11 @@
 # Table of Contents
 
 <details>
-  <summary><a href="#theme-1-1">Theme 1.1</a></summary>
+  <summary><a href="https://github.com/aa358/mywebclass-simulation-intermediate/blob/master/Documentation/Theme_1.1/Theme_1-1.md">Theme 1.1</a></summary>
   <ul>
     <li>
       <details>
-        <summary><a href="#initiative-1">Initiative 1</a></summary>
+        <summary><a href="https://github.com/aa358/mywebclass-simulation-intermediate/blob/master/Documentation/Theme_1.1/Initiatives/initiative_1.md">Initiative 1</a></summary>
         <ul>
           <li>
             <details>
@@ -28,7 +28,7 @@
     </li>
     <li>
       <details>
-        <summary><a href="#initiative-2">Initiative 2</a></summary>
+        <summary><a href="https://github.com/aa358/mywebclass-simulation-intermediate/blob/master/Documentation/Theme_1.1/Initiatives/initiative_2.md">Initiative 2</a></summary>
         <ul>
           <li>
             <details>
